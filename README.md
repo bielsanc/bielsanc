@@ -1,8 +1,4 @@
-<div align="center">
-  <img height="200" src="https://i1-e.pinimg.com/1200x/dd/8e/ae/dd8eae897d0b04646b6b42a34d3fcb65.jpg"  />
-</div>
-
-###
+<br clear="both">
 
 <h1 align="left">Gabriel Ancelmo</h1>
 
@@ -10,7 +6,7 @@
 
 <br clear="both">
 
-<h3 align="center">dev in process...</h3>
+<p align="left">dev in process...</p>
 
 ###
 
@@ -40,19 +36,6 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40" alt="php logo"  />
   <img width="30" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-</div>
-
-###
-
-<h2 align="left">Redes Sociais</h2>
-
-###
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="75" height="40" alt="linkedin logo"  />
-  <a href="https://www.instagram.com/bielsanc/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="75" height="40" alt="instagram logo"  />
-  </a>
 </div>
 
 ###
